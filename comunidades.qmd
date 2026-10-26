@@ -1,5 +1,5 @@
 ---
-title: "Comunidadeds y alianzas"
+title: "Comunidades y alianzas"
 format:
   html:
     css: titulo.css
@@ -11,25 +11,17 @@ Muchas universidades y organizaciones nos prestan aulas y espacios para realizar
 
 Así seguimos construyendo una comunidad activa, abierta y con ganas de seguir creciendo compartiendo lo que sabemos.
 
-
-
 ## Organizaciones aliadas
 
 Proyectos, colectivos y grupos que colaboran con iniciativas concretas, difusión, recursos técnicos o actividades conjuntas. Su participación potencia el crecimiento de la comunidad y amplifica nuestro alcance.
 
-
-::::: columns
+:::: columns
 ::: {.column width="100%"}
 [🔗 Comunidades Informáticas de Argentina - Foro del Conocimiento (FoCo)](https://informaticos.ar/encuentro-de-comunidades-informaticas/)
 
 ![FOCO](image/foco.png){width="80%"}
 :::
-
-:::::
-
-
-
-
+::::
 
 ::::: columns
 ::: {.column width="50%"}
@@ -42,7 +34,6 @@ Proyectos, colectivos y grupos que colaboran con iniciativas concretas, difusió
 [🔗 Estación R](https://estacion-r.com/)
 
 ![Estación R](image/estacionr.png){width="100%"}
-
 :::
 :::::
 
@@ -74,11 +65,8 @@ Espacios con los que compartimos afinidad, intereses y actividades. Nos apoyamos
 :::
 
 ::: {.column width="50%"}
-
 :::
 :::::
-
-
 
 ::::: columns
 ::: {.column width="50%"}
@@ -126,9 +114,6 @@ Conferencias con las que colaboramos a través de charlas cortas, talleres o com
 ::: {.column width="50%"}
 :::
 :::::
-
-
-
 
 <br>
 
